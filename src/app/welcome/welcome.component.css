@@ -1,0 +1,51 @@
+.hero-layout {
+  padding: 24px 16px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  background: radial-gradient(circle at top, #fff8e8 0%, #f2f5ff 45%, #eaf8f1 100%);
+  padding-top: 8%;
+}
+
+.banner {
+  width: min(92vw, 860px);
+  margin-top: 0;
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(27, 45, 84, 0.22);
+}
+
+.stopwatch {
+  width: min(90vw, 360px);
+  margin-bottom: 20px;
+  padding: 14px 20px 18px;
+  border: 2px solid #ff8a00;
+  border-radius: 16px;
+  text-align: center;
+  background: linear-gradient(160deg, #fffef8 0%, #fff2d9 100%);
+  box-shadow: 0 10px 28px rgba(255, 138, 0, 0.25);
+}
+
+.stopwatch-label {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  font-weight: 800;
+  color: #9a4f00;
+}
+
+.counter {
+  margin: 0;
+  padding: 12px 22px;
+  border: 2px solid #ff8a00;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #fffef8 0%, #fff2d9 100%);
+  box-shadow: 0 10px 28px rgba(255, 138, 0, 0.25);
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(2rem, 7vw, 3rem);
+  line-height: 1;
+  font-weight: 800;
+  color: #bf360c;
+  text-shadow: 0 2px 0 #ffd9b8;
+}

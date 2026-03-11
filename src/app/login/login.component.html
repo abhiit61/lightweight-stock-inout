@@ -1,0 +1,39 @@
+<main class="login-page">
+	<section class="login-card">
+		<h1>Welcome Back</h1>
+		<p class="subheading">Login to continue to your dashboard</p>
+
+		<form [formGroup]="loginForm" (ngSubmit)="onLogin()" novalidate>
+			<label for="email">Email</label>
+			<input
+				id="email"
+				type="email"
+				formControlName="email"
+				placeholder="you@example.com"
+			/>
+			<p class="error" *ngIf="loginForm.get('email')?.touched && loginForm.get('email')?.hasError('required')">
+				Email is required.
+			</p>
+			<p class="error" *ngIf="loginForm.get('email')?.touched && loginForm.get('email')?.hasError('email')">
+				Enter a valid email address.
+			</p>
+
+			<label for="password">Password</label>
+			<input
+				id="password"
+				type="password"
+				formControlName="password"
+				placeholder="At least 6 characters"
+			/>
+			<p class="error" *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.hasError('required')">
+				Password is required.
+			</p>
+			<p class="error" *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.hasError('minlength')">
+				Password must be at least 6 characters.
+			</p>
+
+			<button type="submit">Login</button>
+            <button class="register-button" type="button" (click)="onRegister()">Register</button>
+		</form>
+	</section>
+</main>
